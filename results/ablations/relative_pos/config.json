@@ -1,0 +1,17 @@
+{
+  "device": "cuda",
+  "batch_size": 32,
+  "epochs": 8,
+  "block_size": 128,
+  "lr": 0.0003,
+  "weight_decay": 0.1,
+  "grad_clip": 1.0,
+  "dropout": 0.1,
+  "seed": 42,
+  "embed_dim": 128,
+  "n_heads": 4,
+  "num_layers": 4,
+  "early_stop_patience": 3,
+  "warmup_epochs": 2,
+  "save_dir": "results/ablations/relative_pos"
+}

@@ -1,0 +1,42 @@
+{
+  "train_losses": [
+    4.4287021244116085,
+    1.5111001654031853,
+    1.3023436158685517,
+    1.253177206752731
+  ],
+  "val_losses": [
+    4.383666177510804,
+    7.196846953621546,
+    7.404152298576184,
+    7.616882376120325
+  ],
+  "learning_rates": [
+    0.00015,
+    0.0003,
+    0.0002799038105676658,
+    0.000225
+  ],
+  "final_train_loss": 1.253177206752731,
+  "final_val_loss": 7.616882376120325,
+  "args": {
+    "epochs": 8,
+    "batch_size": 32,
+    "block_size": 128,
+    "lr": 0.0003,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "dropout": 0.1,
+    "device": "cuda",
+    "seed": 42,
+    "save_dir": "results/ablations/relative_pos",
+    "early_stop_patience": 3,
+    "warmup_epochs": 2,
+    "embed_dim": 128,
+    "n_heads": 4,
+    "num_layers": 4,
+    "no_pos_emb": false,
+    "use_relative_pos": true,
+    "use_sparse_attention": false
+  }
+}

@@ -1,0 +1,6 @@
+torch==2.5.1
+numpy
+tqdm
+matplotlib
+datasets>=2.14.0
+sentencepiece

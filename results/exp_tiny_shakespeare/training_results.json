@@ -1,0 +1,42 @@
+{
+  "train_losses": [
+    4.435697929472311,
+    2.179011386756423,
+    1.782626055667915,
+    1.636823776963793
+  ],
+  "val_losses": [
+    4.413483123965433,
+    6.408953137293749,
+    7.089692373089621,
+    7.307763828886363
+  ],
+  "learning_rates": [
+    5e-05,
+    0.0001,
+    9.619397662556435e-05,
+    8.535533905932738e-05
+  ],
+  "final_train_loss": 1.636823776963793,
+  "final_val_loss": 7.307763828886363,
+  "args": {
+    "epochs": 10,
+    "batch_size": 64,
+    "block_size": 64,
+    "lr": 0.0001,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "dropout": 0.2,
+    "device": "cuda",
+    "seed": 42,
+    "save_dir": "results/exp_tiny_shakespeare",
+    "early_stop_patience": 3,
+    "warmup_epochs": 2,
+    "embed_dim": 128,
+    "n_heads": 4,
+    "num_layers": 3,
+    "no_pos_emb": false,
+    "use_relative_pos": false,
+    "use_sparse_attention": false
+  }
+}

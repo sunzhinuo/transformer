@@ -1,0 +1,42 @@
+{
+  "train_losses": [
+    4.424391521189978,
+    1.888305863879614,
+    1.6483831058082057,
+    1.6101563418865357
+  ],
+  "val_losses": [
+    4.377849543820019,
+    6.85961142473188,
+    6.96943780749044,
+    7.03603793887676
+  ],
+  "learning_rates": [
+    0.0003,
+    0.00025606601717798207,
+    0.00015,
+    4.3933982822017876e-05
+  ],
+  "final_train_loss": 1.6101563418865357,
+  "final_val_loss": 7.03603793887676,
+  "args": {
+    "epochs": 5,
+    "batch_size": 64,
+    "block_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "dropout": 0.1,
+    "device": "cuda",
+    "seed": 42,
+    "save_dir": "results/exp_small",
+    "early_stop_patience": 3,
+    "warmup_epochs": 1,
+    "embed_dim": 64,
+    "n_heads": 2,
+    "num_layers": 2,
+    "no_pos_emb": false,
+    "use_relative_pos": false,
+    "use_sparse_attention": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "error": "'Namespace' object has no attribute 'no_pos_emb'"
+  },
+  "no_positional": {
+    "error": "'Namespace' object has no attribute 'no_pos_emb'"
+  },
+  "relative_pos": {
+    "error": "'Namespace' object has no attribute 'no_pos_emb'"
+  },
+  "sparse_attention": {
+    "error": "'Namespace' object has no attribute 'no_pos_emb'"
+  }
+}

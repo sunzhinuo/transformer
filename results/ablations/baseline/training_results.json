@@ -1,0 +1,42 @@
+{
+  "train_losses": [
+    4.34272275609639,
+    1.593658867521411,
+    1.3300391760601213,
+    1.2720317598106294
+  ],
+  "val_losses": [
+    4.294464826036088,
+    7.481988640505305,
+    7.6815298204789,
+    7.7872765279240745
+  ],
+  "learning_rates": [
+    0.00015,
+    0.0003,
+    0.0002799038105676658,
+    0.000225
+  ],
+  "final_train_loss": 1.2720317598106294,
+  "final_val_loss": 7.7872765279240745,
+  "args": {
+    "device": "cuda",
+    "batch_size": 32,
+    "epochs": 8,
+    "block_size": 128,
+    "lr": 0.0003,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "dropout": 0.1,
+    "seed": 42,
+    "embed_dim": 128,
+    "n_heads": 4,
+    "num_layers": 4,
+    "early_stop_patience": 3,
+    "warmup_epochs": 2,
+    "save_dir": "results/ablations/baseline",
+    "no_pos_emb": false,
+    "use_relative_pos": false,
+    "use_sparse_attention": false
+  }
+}
